@@ -31,35 +31,37 @@
 
 /* ===== NORMAL MODE ===== */
 .normal-view { max-width: 920px; margin: 0 auto; padding: 28px 18px 64px; }
-.hero { display: flex; flex-direction: column; gap: 6px; margin-bottom: 28px; }
-.hero h1 { margin: 0; font-size: 26px; color: var(--fg); letter-spacing: -0.01em; }
-.hero .role { color: var(--accent); font-size: 15px; }
+.hero { display: flex; flex-direction: column; gap: 8px; margin-bottom: 32px; }
+.hero h1 { margin: 0; font-size: 34px; font-weight: 800; color: var(--fg); letter-spacing: -0.02em; line-height: 1.15; }
+.hero .role { color: var(--accent); font-size: 16px; font-weight: 600; }
 .hero .loc { color: var(--fg-dim); font-size: 12.5px; }
-.hero .links { display: flex; gap: 14px; margin-top: 6px; font-size: 12.5px; flex-wrap: wrap; }
+.hero .links { display: flex; gap: 14px; margin-top: 8px; font-size: 12.5px; flex-wrap: wrap; }
+.hero .links a { font-weight: 600; }
 
 .summary {
   background: var(--bg2); border: 1px solid var(--border); border-radius: 10px;
   padding: 16px 18px; margin-bottom: 30px; color: var(--fg); font-size: 13.5px; line-height: 1.7;
 }
 
-section.block { margin-bottom: 30px; }
+section.block { margin-bottom: 34px; }
 section.block > h2 {
-  font-size: 12px; text-transform: uppercase; letter-spacing: 0.08em; color: var(--fg-dim);
-  border-bottom: 1px solid var(--border); padding-bottom: 8px; margin: 0 0 16px;
+  font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--accent);
+  border-bottom: 1px solid var(--border); padding-bottom: 9px; margin: 0 0 18px;
 }
 
 .job {
   background: var(--bg2); border: 1px solid var(--border); border-radius: 10px;
-  padding: 16px 18px; margin-bottom: 12px; break-inside: avoid;
+  padding: 18px 20px; margin-bottom: 12px; break-inside: avoid;
 }
 .job .jobhead { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; align-items: baseline; }
-.job .jobtitle { color: var(--fg); font-weight: 700; font-size: 14px; }
-.job .jobsub { color: var(--accent2); font-size: 12.5px; }
-.job .when { color: var(--fg-dim); font-size: 12px; white-space: nowrap; }
-.job .blurb { font-size: 12.5px; margin: 4px 0 0; color: var(--fg-dim); }
-.job ul { margin: 10px 0 8px; padding-left: 18px; }
-.job li { margin-bottom: 5px; font-size: 13px; }
-.job .tags { margin-top: 8px; }
+.job .jobtitle { color: var(--fg); font-weight: 800; font-size: 17px; }
+.job .jobsub { color: var(--accent2); font-size: 13px; font-weight: 600; }
+.job .when { color: var(--fg-dim); font-size: 12px; font-weight: 600; white-space: nowrap; }
+.job .blurb { font-size: 12.5px; margin: 5px 0 0; color: var(--fg-dim); }
+.job ul { margin: 12px 0 8px; padding-left: 18px; }
+.job li { margin-bottom: 6px; font-size: 13.5px; }
+.job li b, .job li strong { color: var(--fg); font-weight: 700; }
+.job .tags { margin-top: 10px; }
 
 details.more { margin-top: 6px; }
 details.more > summary {
@@ -76,7 +78,7 @@ details.more .inner { margin-top: 10px; font-size: 12.5px; color: var(--fg-dim);
 
 .projgrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; }
 .card { background: var(--bg2); border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; break-inside: avoid; }
-.card h3 { margin: 0 0 6px; font-size: 13.5px; color: var(--accent); }
+.card h3 { margin: 0 0 6px; font-size: 15px; font-weight: 800; color: var(--accent); }
 .card p { margin: 0 0 8px; font-size: 12.5px; color: var(--fg-dim); line-height: 1.6; }
 .card .checks { margin: 0; padding-left: 16px; font-size: 12px; }
 .card .checks li { margin-bottom: 4px; }

@@ -8,6 +8,7 @@ import {
   skills,
   summary,
 } from '../data/cv'
+import { Html } from './Html'
 
 interface NormalViewProps {
   onEnterConsole: () => void
@@ -28,7 +29,7 @@ export function NormalView({ onEnterConsole }: NormalViewProps) {
         </div>
       </div>
 
-      <div className="summary">{summary}</div>
+      <Html as="div" className="summary" html={summary} />
 
       <section className="block">
         <h2>Experiencia</h2>
@@ -43,7 +44,7 @@ export function NormalView({ onEnterConsole }: NormalViewProps) {
             <p className="blurb dim">{job.blurb}</p>
             <ul>
               {job.bullets.map((bullet, i) => (
-                <li key={i}>{bullet}</li>
+                <Html as="li" key={i} html={bullet} />
               ))}
             </ul>
             <div className="tags">
@@ -84,7 +85,7 @@ export function NormalView({ onEnterConsole }: NormalViewProps) {
               <p>{project.subtitle}</p>
               <ul className="checks">
                 {project.checks.map((check, i) => (
-                  <li key={i}>{check}</li>
+                  <Html as="li" key={i} html={check} />
                 ))}
               </ul>
               {project.note && <p className="dim note">{project.note}</p>}

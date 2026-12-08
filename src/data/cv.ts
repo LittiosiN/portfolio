@@ -35,8 +35,8 @@ export const profile = {
 }
 
 export const summary =
-  'Desarrollador full stack con más de 20 años de trayectoria, desde BASIC/Pascal en el secundario técnico ' +
-  'hasta arquitecturas modernas con React, TypeScript, Node/NestJS y Java. Más allá de la ejecución, tengo ' +
+  'Desarrollador full stack con <b>más de 20 años</b> de trayectoria, desde BASIC/Pascal en el secundario técnico ' +
+  'hasta arquitecturas modernas con <b>React</b>, <b>TypeScript</b>, <b>Node/NestJS</b> y <b>Java</b>. Más allá de la ejecución, tengo ' +
   'experiencia real diseñando arquitecturas desde cero — decisiones de modelado de datos, autenticación, ' +
   'migración de datos en producción y CI/CD — y en roles de equipo asumí de forma natural responsabilidades ' +
   'de mentoring y definición de criterios técnicos.'
@@ -49,10 +49,10 @@ export const jobs: Job[] = [
     when: '2023 — actualidad',
     blurb: 'Proyecto para una de las principales petroleras del país: WMCA (Wells Manager Center Asistido), sistema de gestión de pozos.',
     bullets: [
-      'Desarrollo desde cero de uno de los microfrontends del sistema: React 18 + TypeScript + Vite + MUI, con Module Federation.',
-      'Adopción de React Query para server-state, separado correctamente del estado de UI.',
-      'Lint estricto y testing con Vitest; mantenimiento de un módulo legacy heredado de mayor complejidad.',
-      'Trabajo ocasional en los microservicios backend del sistema: Java/Spring Boot y NestJS + TypeORM + PostgreSQL.',
+      'Desarrollo desde cero de uno de los microfrontends del sistema: <b>React 18 + TypeScript + Vite + MUI</b>, con Module Federation.',
+      'Adopción de <b>React Query</b> para server-state, separado correctamente del estado de UI.',
+      'Lint estricto y testing con <b>Vitest</b>; mantenimiento de un módulo legacy heredado de mayor complejidad.',
+      'Trabajo ocasional en los microservicios backend del sistema: <b>Java/Spring Boot</b> y <b>NestJS + TypeORM + PostgreSQL</b>.',
     ],
     tags: ['React', 'TypeScript', 'Vite', 'NestJS', 'Java', 'Docker'],
   },
@@ -63,11 +63,11 @@ export const jobs: Job[] = [
     when: '2016 — actualidad',
     blurb: 'Diseño y sostenimiento autónomo de la infraestructura completa de un medio digital (16.000+ artículos).',
     bullets: [
-      'Diseñé una arquitectura propia de tres servicios: API (Node/Express/MongoDB), panel de administración (Next.js/React) y sitio público (Gatsby).',
-      'Definí un esquema de autenticación en dos niveles, con rate limiting consciente de proxy reverso.',
+      'Diseñé una arquitectura propia de <b>tres servicios</b>: API (Node/Express/MongoDB), panel de administración (Next.js/React) y sitio público (Gatsby).',
+      'Definí un esquema de autenticación en <b>dos niveles</b>, con rate limiting consciente de proxy reverso.',
       'Diseñé un modelo de datos con slugs únicos, redirecciones automáticas y snapshots de última publicación para diffing editorial.',
-      'Lideré la migración de más de 16.000 artículos desde un sistema legacy, con scripts idempotentes y reversables.',
-      'Implementé un flujo de deploy: el panel dispara y monitorea pipelines de CI/CD desde la propia interfaz.',
+      'Lideré la migración de <b>más de 16.000 artículos</b> desde un sistema legacy, con scripts idempotentes y reversables.',
+      'Implementé un flujo de deploy: el panel dispara y monitorea pipelines de <b>CI/CD</b> desde la propia interfaz.',
     ],
     tags: ['Node.js', 'MongoDB', 'Next.js', 'Gatsby', 'GCP', 'Firebase'],
     moreDetail:
@@ -83,9 +83,9 @@ export const jobs: Job[] = [
     when: '2019 — 2023',
     blurb: 'Backoffice y aplicación principal del Marketplace de Frávega.',
     bullets: [
-      'Referente técnico informal del equipo: onboarding, seguimiento y code review de nuevos integrantes.',
+      'Referente técnico informal del equipo: <b>onboarding, seguimiento y code review</b> de nuevos integrantes.',
       'Definición de criterios de manejo de errores, estado y patrones de diseño del equipo.',
-      'Lideré la migración a TypeScript de los servicios de backoffice y la actualización de Next.js.',
+      'Lideré la <b>migración a TypeScript</b> de los servicios de backoffice y la actualización de Next.js.',
     ],
     tags: ['React', 'Next.js', 'NestJS', 'GraphQL', 'MongoDB'],
   },
@@ -106,8 +106,8 @@ export const projects: Project[] = [
     subtitle: 'Plataforma editorial propia · proyecto independiente · 2016—actualidad',
     checks: [
       'Arquitectura integral: API (Node/Express/Mongo) + panel CMS (Next.js/React) + sitio público (Gatsby)',
-      'Dispara y monitorea deploys de CI/CD desde la propia UI del panel',
-      '~16.000 artículos migrados con scripts idempotentes y reversables',
+      'Dispara y monitorea deploys de <b>CI/CD</b> desde la propia UI del panel',
+      '<b>~16.000 artículos</b> migrados con scripts idempotentes y reversables',
     ],
     note: 'En preparación: demo pública con datos de ejemplo.',
   },
@@ -116,8 +116,8 @@ export const projects: Project[] = [
     name: 'WMCA',
     subtitle: 'Wells Manager Center Asistido · sistema corporativo · 2023—actualidad',
     checks: [
-      'Frontend en microfrontends: React 18 · Vite 7 · MUI 7 · Module Federation',
-      'Microservicios NestJS + TypeORM + PostgreSQL y Java/Spring Boot',
+      'Frontend en microfrontends: <b>React 18 · Vite 7 · MUI 7</b> · Module Federation',
+      'Microservicios <b>NestJS + TypeORM + PostgreSQL</b> y <b>Java/Spring Boot</b>',
       'ESLint estricto, Vitest nativo, CI en GitLab con gate de npm audit',
     ],
   },
