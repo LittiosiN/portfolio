@@ -4,8 +4,13 @@ CV personal con dos modos de visualización (vista normal y modo consola navegab
 comandos), temas de color inspirados en paletas clásicas de terminal Linux, y descarga
 a PDF vía impresión del navegador.
 
-Los textos y datos del CV viven en [`cv.md`](./cv.md) como referencia legible; la fuente
-estructurada que consume la app es [`src/data/cv.ts`](./src/data/cv.ts).
+## Editar los textos del CV
+
+Todo el contenido (experiencia, proyectos, skills, etc.) vive en [`cv.yaml`](./cv.yaml).
+Editá ese archivo, corré `npm run dev` o `npm run build` y los cambios se reflejan solos
+— `src/data/cv.ts` solo lo parsea y tipa, no contiene datos.
+
+Las negritas dentro de un texto se escriben como HTML simple: `<b>texto</b>`.
 
 ## Desarrollo
 
