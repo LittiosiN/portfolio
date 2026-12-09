@@ -3,19 +3,19 @@
 
 profile:
   name: "Joaquín Ignacio Abelleira Iglesias"
-  role: "Senior Full Stack Developer — React/TypeScript · Node/NestJS · Java"
+  role: "Senior Full Stack Developer — React/TypeScript · Node/NestJS · Java · Claude"
   location: "Buenos Aires, Argentina · 20+ años de experiencia en desarrollo de software"
   email: "joaquinabelleira@gmail.com"
   linkedin: "https://linkedin.com/in/joaquin-ignacio-abelleira-iglesias-a30332193"
 
 summary: >-
-  Desarrollador full stack con <b>más de 20 años</b> de trayectoria, desde BASIC/Pascal en el
-  secundario técnico hasta arquitecturas modernas con <b>React</b>, <b>TypeScript</b>,
-  <b>Node/NestJS</b> y <b>Java</b>. Más allá de la ejecución, tengo experiencia real diseñando
-  arquitecturas desde cero — decisiones de modelado de datos, autenticación, migración de
-  datos en producción y CI/CD — y en roles de equipo asumí de forma natural responsabilidades
-  de mentoring y definición de criterios técnicos. Capaz de operar como <b>equipo completo</b>
-  cuando hace falta — del diseño de arquitectura al sostenimiento de infraestructura en
+  Desarrollador full stack con <b>más de 20 años</b> de trayectoria, desde Java para mobiles
+  en videojuegos hasta arquitecturas modernas con <b>React</b>, <b>TypeScript</b>,
+  <b>Node/NestJS</b> y el uso de <b>IA(Claude)</b>. Más allá de programación, tengo experiencia real diseñando
+  arquitecturas desde cero — decisiones de modelado de datos, migración, autenticación, CI/CD, 
+  diseño de API e interfaz de usuario — y en roles de equipo asumí de forma natural responsabilidades
+  de mentoring, code review y organización. Capaz de operar como <b>equipo completo</b>
+  cuando hace falta — del diseño al sostenimiento de infraestructura en
   producción — sin depender de otros roles para tomar decisiones técnicas de punta a punta.
 
 jobs:
@@ -24,30 +24,30 @@ jobs:
     subtitle: "Desarrollador Full Stack"
     when: "2023 — actualidad"
     blurb: >-
-      Proyecto para una de las principales petroleras del país: WMCA (Wells Manager Center
+      Proyecto para una de las principales petroleras del país (https://www.pan-energy.com/): WMCA (Wells Manager Center
       Asistido), sistema de gestión de pozos.
     bullets:
-      - "Desarrollo desde cero de uno de los microfrontends del sistema: <b>React 18 + TypeScript + Vite + MUI</b>, con Module Federation."
+      - "Desarrollo desde cero de interfaces(microfrontends) del sistema: <b>React 18 + TypeScript + Vite + MUI</b>, con Module Federation."
       - "Adopción de <b>React Query</b> para server-state, separado correctamente del estado de UI."
       - "Lint estricto y testing con <b>Vitest</b>; mantenimiento de un módulo legacy heredado de mayor complejidad."
-      - "Trabajo ocasional en los microservicios backend del sistema: <b>Java/Spring Boot</b> y <b>NestJS + TypeORM + PostgreSQL</b>."
-    tags: [React, TypeScript, Vite, NestJS, Java, Docker]
+      - "Trabajo en los microservicios backend del sistema: <b>Java/Spring Boot</b> y <b>NestJS + TypeORM + PostgreSQL</b>."
+    tags: [React, TypeScript, Vite, NestJS, Java, Docker, PostgreSQL]
 
   - id: newsroom
     title: "Proyecto independiente"
     subtitle: "Arquitecto & Desarrollador Full Stack"
-    when: "2016 — actualidad"
+    when: "2022 — actualidad"
     blurb: >-
       Diseño y sostenimiento autónomo de la infraestructura completa de un medio digital
       (16.000+ artículos).
     bullets:
       - "Diseñé una arquitectura propia de <b>tres servicios</b>: API (Node/Express/MongoDB), panel de administración (Next.js/React) y sitio público (Gatsby)."
       - "Definí un esquema de autenticación en <b>dos niveles</b>, con rate limiting consciente de proxy reverso."
-      - "Diseñé un modelo de datos con slugs únicos, redirecciones automáticas y snapshots de última publicación para diffing editorial."
-      - "Lideré la migración de <b>más de 16.000 artículos</b> desde un sistema legacy, con scripts idempotentes y reversables."
+      - "Diseñé un modelo de datos con slugs únicos, redirecciones automáticas para articulos y snapshots de última publicación para diffing editorial."
+      - "Armé la migración de <b>más de 16.000 artículos</b> desde un sistema legacy, con scripts idempotentes y reversables."
       - "Implementé un flujo de deploy: el panel dispara y monitorea pipelines de <b>CI/CD</b> desde la propia interfaz."
       - "Relevé la dinámica real de trabajo de los usuarios editoriales (edición de notas y armado de portada) y diseñé en consecuencia un <b>puente de previsualización</b> entre el panel y el sitio público, reutilizando sus componentes reales en lugar de duplicarlos, más un editor de portada con <b>drag & drop</b> que replica cómo piensan el armado de tapa un editor o diagramador."
-    tags: [Node.js, MongoDB, Next.js, Gatsby, GCP, Firebase]
+    tags: [Node.js, MongoDB, Next.js, Gatsby, GCP, Firebase, Docker]
     moreDetail: >-
       SEO técnico avanzado (sitemap con lastmod real por artículo, sitemap específico para
       Google News, feed RSS, metadata Open Graph/JSON-LD) y estrategia de PWA con cacheo
