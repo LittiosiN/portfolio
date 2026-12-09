@@ -1,7 +1,7 @@
 // "Filesystem" simulado del modo consola. Deriva su contenido de ./cv.ts
 // para no duplicar los datos del CV — solo agrega el formato/resaltado tipo terminal.
 
-import { aiWorkflow, earlyCareer, education, jobs, profile, projects } from './cv'
+import { aiWorkflow, earlyCareer, education, jobs, leadership, profile, projects } from './cv'
 
 function jobToConsole(job: (typeof jobs)[number]): string {
   const bullets = job.bullets.map((b) => `  <span class="ok">▸</span> ${b}`).join('\n')
@@ -34,6 +34,10 @@ export const FS: Record<string, string> = {
     `<span class="h1"># ${aiWorkflow.heading}</span>\n\n` +
     aiWorkflow.bullets.map((b) => `  <span class="ok">▸</span> ${b}`).join('\n') +
     `\n\n<span class="dim">Esta página es, en sí misma, una muestra de ese flujo.</span>`,
+
+  'liderazgo.md':
+    `<span class="h1"># ${leadership.heading}</span>\n\n` +
+    leadership.bullets.map((b) => `  <span class="ok">▸</span> ${b}`).join('\n'),
 
   'contacto.txt': `email    ${profile.email}\nlinkedin ${profile.linkedin.replace('https://', '')}\nubicación ${profile.location.split('·')[0].trim()}`,
 }

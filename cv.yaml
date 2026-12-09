@@ -46,6 +46,7 @@ jobs:
       - "Diseñé un modelo de datos con slugs únicos, redirecciones automáticas y snapshots de última publicación para diffing editorial."
       - "Lideré la migración de <b>más de 16.000 artículos</b> desde un sistema legacy, con scripts idempotentes y reversables."
       - "Implementé un flujo de deploy: el panel dispara y monitorea pipelines de <b>CI/CD</b> desde la propia interfaz."
+      - "Relevé la dinámica real de trabajo de los usuarios editoriales (edición de notas y armado de portada) y diseñé en consecuencia un <b>puente de previsualización</b> entre el panel y el sitio público, reutilizando sus componentes reales en lugar de duplicarlos, más un editor de portada con <b>drag & drop</b> que replica cómo piensan el armado de tapa un editor o diagramador."
     tags: [Node.js, MongoDB, Next.js, Gatsby, GCP, Firebase]
     moreDetail: >-
       SEO técnico avanzado (sitemap con lastmod real por artículo, sitemap específico para
@@ -115,3 +116,11 @@ aiWorkflow:
     - "Debugging asistido sobre bases de código grandes y heredadas."
     - "Formación específica en MCP (Model Context Protocol) y arquitecturas de agentes vía programas educativos de Anthropic."
     - "Este mismo CV y su sitio interactivo fueron construidos íntegramente con este flujo de trabajo."
+
+leadership:
+  heading: "Liderazgo, análisis de producto y colaboración"
+  bullets:
+    - "Experiencia coordinando equipos de trabajo múltiples en paralelo, cuidando la sincronía y la comunicación fluida entre personas con roles distintos."
+    - "Relevamiento de requerimientos y análisis de casos de uso reales: antes de escribir código, estudio la dinámica concreta del trabajo diario del usuario para diseñar en función de eso, no al revés."
+    - "Rol habitual de referencia técnica informal dentro de los equipos: mentoring, onboarding y definición de criterios compartidos, sin necesidad de un título formal de liderazgo."
+    - "Perfil orientado a que el trabajo en equipo funcione y las cosas se terminen bien — prioridad en la calidad y la sintonía del equipo por sobre la autoridad jerárquica."

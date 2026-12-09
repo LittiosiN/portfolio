@@ -3,6 +3,7 @@ import {
   earlyCareer,
   education,
   jobs,
+  leadership,
   profile,
   projects,
   skills,
@@ -96,8 +97,23 @@ export function NormalView({ onEnterConsole }: NormalViewProps) {
 
       <section className="block">
         <h2>{aiWorkflow.heading}</h2>
-        <div className="summary" style={{ marginBottom: 0 }}>
-          {aiWorkflow.bullets.join(' ')}
+        <div className="job" style={{ marginBottom: 0 }}>
+          <ul style={{ marginTop: 0 }}>
+            {aiWorkflow.bullets.map((bullet, i) => (
+              <Html as="li" key={i} html={bullet} />
+            ))}
+          </ul>
+        </div>
+      </section>
+
+      <section className="block">
+        <h2>{leadership.heading}</h2>
+        <div className="job" style={{ marginBottom: 0 }}>
+          <ul style={{ marginTop: 0 }}>
+            {leadership.bullets.map((bullet, i) => (
+              <Html as="li" key={i} html={bullet} />
+            ))}
+          </ul>
         </div>
       </section>
 

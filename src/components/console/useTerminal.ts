@@ -18,6 +18,7 @@ const AUTOCOMPLETE_LIST = [
   'cat experiencia-temprana.md',
   'cat formacion.md',
   'cat ia-workflow.md',
+  'cat liderazgo.md',
   'cat contacto.txt',
   'cat proyectos/newsroom-stack',
   'cat proyectos/wmca',

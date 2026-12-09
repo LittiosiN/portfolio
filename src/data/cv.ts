@@ -46,6 +46,10 @@ interface CvData {
     heading: string
     bullets: string[]
   }
+  leadership: {
+    heading: string
+    bullets: string[]
+  }
 }
 
 const data = load(cvYamlRaw) as CvData
@@ -58,3 +62,4 @@ export const projects = data.projects
 export const skills = data.skills
 export const education = data.education
 export const aiWorkflow = data.aiWorkflow
+export const leadership = data.leadership
