@@ -30,7 +30,10 @@
 .swatch i { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
 
 /* ===== NORMAL MODE ===== */
-.normal-view { max-width: 920px; margin: 0 auto; padding: 28px 18px 64px; }
+.normal-view {
+  max-width: 920px; margin: 0 auto; padding: 28px 18px 64px;
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}
 .hero { display: flex; flex-direction: column; gap: 8px; margin-bottom: 32px; }
 .hero h1 { margin: 0; font-size: 34px; font-weight: 800; color: var(--fg); letter-spacing: -0.02em; line-height: 1.15; }
 .hero .role { color: var(--accent); font-size: 16px; font-weight: 600; }
@@ -62,6 +65,7 @@ section.block > h2 {
 .job li { margin-bottom: 6px; font-size: 13.5px; }
 .job li b, .job li strong { color: var(--fg); font-weight: 700; }
 .job .tags { margin-top: 10px; }
+.job .tags .tag, .card .tags .tag, .skillcol .tags .tag { font-weight: 500; }
 
 details.more { margin-top: 6px; }
 details.more > summary {
