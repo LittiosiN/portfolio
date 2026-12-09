@@ -1,8 +1,11 @@
-// Fuente única de datos del CV: ../../cv.yaml (editá ahí, este archivo solo
-// parsea y tipa ese contenido — no edites los datos acá).
+// Fuente única de datos del CV: ../../cv.yaml (español) y ../../cv.en.yaml (inglés,
+// placeholder a traducir). Este archivo solo parsea y tipa ese contenido — no edites
+// los datos acá.
 
 import { load } from 'js-yaml'
-import cvYamlRaw from '../../cv.yaml?raw'
+import cvEsRaw from '../../cv.yaml?raw'
+import cvEnRaw from '../../cv.en.yaml?raw'
+import type { Language } from '../language/language'
 
 export interface Job {
   id: string
@@ -28,7 +31,7 @@ export interface Project {
   note?: string
 }
 
-interface CvData {
+export interface CvData {
   profile: {
     name: string
     role: string
@@ -52,14 +55,11 @@ interface CvData {
   }
 }
 
-const data = load(cvYamlRaw) as CvData
+const CV_BY_LANGUAGE: Record<Language, CvData> = {
+  es: load(cvEsRaw) as CvData,
+  en: load(cvEnRaw) as CvData,
+}
 
-export const profile = data.profile
-export const summary = data.summary
-export const jobs = data.jobs
-export const earlyCareer = data.earlyCareer
-export const projects = data.projects
-export const skills = data.skills
-export const education = data.education
-export const aiWorkflow = data.aiWorkflow
-export const leadership = data.leadership
+export function getCvData(language: Language): CvData {
+  return CV_BY_LANGUAGE[language]
+}

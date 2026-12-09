@@ -1,5 +1,6 @@
-import { useCallback, useRef, useState } from 'react'
-import { FS, PROYECTOS } from '../../data/consoleFs'
+import { useCallback, useMemo, useRef, useState } from 'react'
+import { buildFS, buildProyectos } from '../../data/consoleFs'
+import type { Language } from '../../language/language'
 import { THEMES, isThemeName, type ThemeName } from '../../theme/themes'
 
 export interface TerminalLine {
@@ -46,13 +47,16 @@ function escapeHtml(s: string): string {
   return s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
 }
 
-export function useTerminal(onThemeChange: (name: ThemeName) => void, onExit: () => void) {
+export function useTerminal(language: Language, onThemeChange: (name: ThemeName) => void, onExit: () => void) {
   const [lines, setLines] = useState<TerminalLine[]>([])
   const idRef = useRef(0)
   const nextId = () => ++idRef.current
 
   const history = useRef<string[]>([])
   const historyIdx = useRef(0)
+
+  const FS = useMemo(() => buildFS(language), [language])
+  const PROYECTOS = useMemo(() => buildProyectos(language), [language])
 
   const push = useCallback((content: string, kind: TerminalLine['kind'] = 'output', variant?: TerminalLine['variant']) => {
     setLines((prev) => [...prev, { id: nextId(), kind, content, variant }])
@@ -82,7 +86,7 @@ export function useTerminal(onThemeChange: (name: ThemeName) => void, onExit: ()
       }
       push(Object.keys(FS).map((k) => `<span class="ok">${k}</span>`).join('   ') + '   <span class="h2">proyectos/</span>')
     },
-    [push],
+    [push, FS, PROYECTOS],
   )
 
   const runCat = useCallback(
@@ -103,7 +107,7 @@ export function useTerminal(onThemeChange: (name: ThemeName) => void, onExit: ()
       }
       push(`cat: ${arg}: no existe. Probá: ls`, 'output', 'bad')
     },
-    [push],
+    [push, FS, PROYECTOS],
   )
 
   const runTheme = useCallback(
@@ -160,7 +164,7 @@ export function useTerminal(onThemeChange: (name: ThemeName) => void, onExit: ()
           push(`comando no encontrado: ${base}. Probá <span class="ok">help</span>`, 'output', 'bad')
       }
     },
-    [push, clear, runHelp, runLs, runCat, runTheme, onExit],
+    [push, clear, runHelp, runLs, runCat, runTheme, onExit, FS],
   )
 
   const submit = useCallback(

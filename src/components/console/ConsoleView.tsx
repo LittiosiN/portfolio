@@ -1,16 +1,18 @@
 import { useEffect, useRef, useState } from 'react'
+import type { Language } from '../../language/language'
 import type { ThemeName } from '../../theme/themes'
 import { useTerminal } from './useTerminal'
 
 interface ConsoleViewProps {
+  language: Language
   onThemeChange: (name: ThemeName) => void
   onExit: () => void
 }
 
 const BANNER_LINE_COUNT = 5
 
-export function ConsoleView({ onThemeChange, onExit }: ConsoleViewProps) {
-  const { lines, banner, submit, historyUp, historyDown, autocomplete } = useTerminal(onThemeChange, onExit)
+export function ConsoleView({ language, onThemeChange, onExit }: ConsoleViewProps) {
+  const { lines, banner, submit, historyUp, historyDown, autocomplete } = useTerminal(language, onThemeChange, onExit)
   const [value, setValue] = useState('')
   const screenRef = useRef<HTMLDivElement>(null)
   const inputRef = useRef<HTMLInputElement>(null)

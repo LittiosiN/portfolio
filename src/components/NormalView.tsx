@@ -1,21 +1,19 @@
-import {
-  aiWorkflow,
-  earlyCareer,
-  education,
-  jobs,
-  leadership,
-  profile,
-  projects,
-  skills,
-  summary,
-} from '../data/cv'
+import { useMemo } from 'react'
+import { getCvData } from '../data/cv'
+import type { Language } from '../language/language'
+import { getUiStrings } from '../language/uiStrings'
 import { Html } from './Html'
 
 interface NormalViewProps {
+  language: Language
   onEnterConsole: () => void
 }
 
-export function NormalView({ onEnterConsole }: NormalViewProps) {
+export function NormalView({ language, onEnterConsole }: NormalViewProps) {
+  const cv = useMemo(() => getCvData(language), [language])
+  const ui = useMemo(() => getUiStrings(language), [language])
+  const { profile, summary, jobs, earlyCareer, projects, aiWorkflow, leadership, skills, education } = cv
+
   return (
     <div className="normal-view">
       <div className="hero">
@@ -33,7 +31,7 @@ export function NormalView({ onEnterConsole }: NormalViewProps) {
       <Html as="div" className="summary" html={summary} />
 
       <section className="block">
-        <h2>Experiencia</h2>
+        <h2>{ui.experience}</h2>
         {jobs.map((job) => (
           <div className="job" key={job.id}>
             <div className="jobhead">
@@ -57,7 +55,7 @@ export function NormalView({ onEnterConsole }: NormalViewProps) {
             </div>
             {job.moreDetail && (
               <details className="more">
-                <summary>ver más detalle técnico</summary>
+                <summary>{ui.seeMoreDetail}</summary>
                 <div className="inner">{job.moreDetail}</div>
               </details>
             )}
@@ -65,7 +63,7 @@ export function NormalView({ onEnterConsole }: NormalViewProps) {
         ))}
 
         <details className="more" style={{ marginTop: 4 }}>
-          <summary>ver inicios de carrera (2004 — 2015)</summary>
+          <summary>{ui.seeEarlyCareer}</summary>
           <div className="inner">
             {earlyCareer.map((item) => (
               <div className="early-item" key={item.when}>
@@ -78,7 +76,7 @@ export function NormalView({ onEnterConsole }: NormalViewProps) {
       </section>
 
       <section className="block">
-        <h2>Proyectos técnicos destacados</h2>
+        <h2>{ui.featuredProjects}</h2>
         <div className="projgrid">
           {projects.map((project) => (
             <div className="card" key={project.id}>
@@ -118,7 +116,7 @@ export function NormalView({ onEnterConsole }: NormalViewProps) {
       </section>
 
       <section className="block">
-        <h2>Stack técnico</h2>
+        <h2>{ui.techStack}</h2>
         <div className="skillsgrid">
           {Object.entries(skills).map(([group, items]) => (
             <div className="skillcol" key={group}>
@@ -136,7 +134,7 @@ export function NormalView({ onEnterConsole }: NormalViewProps) {
       </section>
 
       <section className="block">
-        <h2>Formación &amp; idiomas</h2>
+        <h2>{ui.educationLanguages}</h2>
         <div className="job" style={{ marginBottom: 0 }}>
           <ul style={{ marginTop: 0 }}>
             {education.map((item, i) => (
@@ -147,13 +145,13 @@ export function NormalView({ onEnterConsole }: NormalViewProps) {
       </section>
 
       <div className="cta-console no-print">
-        <p>¿Te gusta explorar? Hay una versión navegable por línea de comandos, con el mismo contenido.</p>
+        <p>{ui.consoleCta}</p>
         <button className="btn primary" onClick={onEnterConsole}>
-          ▸ entrar al modo consola
+          {ui.consoleCtaButton}
         </button>
       </div>
 
-      <footer className="fsig no-print">construido con React + Claude Code · tema actual guardado en este navegador</footer>
+      <footer className="fsig no-print">{ui.footer}</footer>
     </div>
   )
 }

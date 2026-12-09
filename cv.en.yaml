@@ -1,0 +1,113 @@
+# English version — TODO: translate each field below (same structure as cv.yaml).
+# Bold text inside a string is written as simple HTML: <b>text</b>.
+
+profile:
+  name: "Joaquín Ignacio Abelleira Iglesias"
+  role: "Senior Software Engineer — React/TypeScript · Node/NestJS · Java"
+  location: "Buenos Aires, Argentina · 20+ years of software development experience"
+  email: "joaquinabelleira@gmail.com"
+  linkedin: "https://linkedin.com/in/joaquin-ignacio-abelleira-iglesias-a30332193"
+
+summary: >-
+  TODO: translate summary.
+
+jobs:
+  - id: wmca
+    title: "TODO: translate title"
+    subtitle: "TODO: translate subtitle"
+    when: "2023 — present"
+    blurb: >-
+      TODO: translate blurb.
+    bullets:
+      - "TODO: translate bullet 1"
+      - "TODO: translate bullet 2"
+      - "TODO: translate bullet 3"
+      - "TODO: translate bullet 4"
+    tags: [React, TypeScript, Vite, NestJS, Java, Docker]
+
+  - id: newsroom
+    title: "TODO: translate title"
+    subtitle: "TODO: translate subtitle"
+    when: "2016 — present"
+    blurb: >-
+      TODO: translate blurb.
+    bullets:
+      - "TODO: translate bullet 1"
+      - "TODO: translate bullet 2"
+      - "TODO: translate bullet 3"
+      - "TODO: translate bullet 4"
+      - "TODO: translate bullet 5"
+      - "TODO: translate bullet 6"
+    tags: [Node.js, MongoDB, Next.js, Gatsby, GCP, Firebase]
+    moreDetail: >-
+      TODO: translate moreDetail.
+
+  - id: fravega
+    title: "Frávega"
+    subtitle: "TODO: translate subtitle"
+    when: "2019 — 2023"
+    blurb: "TODO: translate blurb."
+    bullets:
+      - "TODO: translate bullet 1"
+      - "TODO: translate bullet 2"
+      - "TODO: translate bullet 3"
+    tags: [React, Next.js, NestJS, GraphQL, MongoDB]
+
+earlyCareer:
+  - when: "2004—2006"
+    text: "TODO: translate"
+  - when: "2006—2009"
+    text: "TODO: translate"
+  - when: "2009"
+    text: "TODO: translate"
+  - when: "2009—2010"
+    text: "TODO: translate"
+  - when: "2010—2015"
+    text: "TODO: translate"
+
+projects:
+  - id: newsroom-stack
+    name: "Newsroom Stack"
+    subtitle: "TODO: translate subtitle"
+    checks:
+      - "TODO: translate check 1"
+      - "TODO: translate check 2"
+      - "TODO: translate check 3"
+    note: "TODO: translate note."
+
+  - id: wmca
+    name: "WMCA"
+    subtitle: "TODO: translate subtitle"
+    checks:
+      - "TODO: translate check 1"
+      - "TODO: translate check 2"
+      - "TODO: translate check 3"
+
+skills:
+  Frontend: [React, TypeScript, Next.js, Gatsby, MUI, Redux Toolkit, React Query, Module Federation]
+  Backend: [Node.js, Express, NestJS, GraphQL, Java, Spring Boot]
+  Data: [MongoDB, Mongoose, PostgreSQL, TypeORM]
+  "Infra / DevOps": [Docker, GitHub Actions, GitLab CI/CD, Jenkins, GCP, Firebase, Linux/VPS]
+
+education:
+  - "TODO: translate (Technical Programmer — ...)"
+  - "TODO: translate (Systems Engineering — UBA — unfinished)"
+  - "Spanish — native · English — intermediate"
+
+aiWorkflow:
+  heading: "AI-powered workflow"
+  bullets:
+    - "TODO: translate bullet 1"
+    - "TODO: translate bullet 2"
+    - "TODO: translate bullet 3"
+    - "TODO: translate bullet 4"
+    - "TODO: translate bullet 5 (MCP/Anthropic training)"
+    - "TODO: translate bullet 6"
+
+leadership:
+  heading: "Leadership, product thinking & collaboration"
+  bullets:
+    - "TODO: translate bullet 1"
+    - "TODO: translate bullet 2"
+    - "TODO: translate bullet 3"
+    - "TODO: translate bullet 4"

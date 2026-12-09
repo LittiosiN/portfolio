@@ -1,14 +1,25 @@
+import { LANGUAGES, LANGUAGE_LABEL, type Language } from '../language/language'
 import { THEMES, THEME_LABEL, THEME_SWATCH, type ThemeName } from '../theme/themes'
 
 interface TopBarProps {
   theme: ThemeName
   onThemeChange: (name: ThemeName) => void
+  language: Language
+  onLanguageChange: (lang: Language) => void
   consoleActive: boolean
   onToggleConsole: () => void
   onDownloadPdf: () => void
 }
 
-export function TopBar({ theme, onThemeChange, consoleActive, onToggleConsole, onDownloadPdf }: TopBarProps) {
+export function TopBar({
+  theme,
+  onThemeChange,
+  language,
+  onLanguageChange,
+  consoleActive,
+  onToggleConsole,
+  onDownloadPdf,
+}: TopBarProps) {
   return (
     <div className="topbar no-print">
       <div className="dots">
@@ -17,6 +28,18 @@ export function TopBar({ theme, onThemeChange, consoleActive, onToggleConsole, o
         <span className="dot g" />
       </div>
       <span className="who">joaquin@portfolio</span>
+      <div className="themebar">
+        {LANGUAGES.map((lang) => (
+          <button
+            key={lang}
+            className={`swatch${language === lang ? ' active' : ''}`}
+            onClick={() => onLanguageChange(lang)}
+          >
+            {LANGUAGE_LABEL[lang]}
+          </button>
+        ))}
+      </div>
+      <span className="topbar-sep" />
       <div className="themebar">
         {THEMES.map((name) => (
           <button

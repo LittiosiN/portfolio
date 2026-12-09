@@ -3,10 +3,12 @@ import './App.css'
 import { TopBar } from './components/TopBar'
 import { NormalView } from './components/NormalView'
 import { ConsoleView } from './components/console/ConsoleView'
+import { useLanguage } from './language/useLanguage'
 import { useTheme } from './theme/useTheme'
 
 function App() {
   const { theme, setTheme } = useTheme()
+  const { language, setLanguage } = useLanguage()
   const [consoleActive, setConsoleActive] = useState(false)
 
   const enterConsole = useCallback(() => setConsoleActive(true), [])
@@ -24,14 +26,16 @@ function App() {
       <TopBar
         theme={theme}
         onThemeChange={setTheme}
+        language={language}
+        onLanguageChange={setLanguage}
         consoleActive={consoleActive}
         onToggleConsole={toggleConsole}
         onDownloadPdf={downloadPdf}
       />
       {consoleActive ? (
-        <ConsoleView onThemeChange={setTheme} onExit={enterNormal} />
+        <ConsoleView language={language} onThemeChange={setTheme} onExit={enterNormal} />
       ) : (
-        <NormalView onEnterConsole={enterConsole} />
+        <NormalView language={language} onEnterConsole={enterConsole} />
       )}
     </>
   )
