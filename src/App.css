@@ -126,6 +126,20 @@ footer.fsig { color: var(--fg-dim); font-size: 11.5px; text-align: center; paddi
 .helpgrid { display: grid; grid-template-columns: auto 1fr; gap: 3px 14px; margin: 4px 0; }
 .helpgrid .k { color: var(--accent); }
 
+/* boot-up: las primeras líneas (banner inicial) entran escalonadas, como si se tipearan solas */
+.line-in {
+  opacity: 0;
+  animation: console-line-in 0.35s ease-out forwards;
+  animation-delay: calc(var(--line-index, 0) * 90ms);
+}
+@keyframes console-line-in {
+  from { opacity: 0; transform: translateX(-6px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .line-in { animation: none; opacity: 1; }
+}
+
 @media (max-width: 560px) {
   body { font-size: 13px; }
   .normal-view { padding: 18px 14px 48px; }

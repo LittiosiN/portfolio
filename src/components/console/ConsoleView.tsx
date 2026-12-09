@@ -7,6 +7,8 @@ interface ConsoleViewProps {
   onExit: () => void
 }
 
+const BANNER_LINE_COUNT = 5
+
 export function ConsoleView({ onThemeChange, onExit }: ConsoleViewProps) {
   const { lines, banner, submit, historyUp, historyDown, autocomplete } = useTerminal(onThemeChange, onExit)
   const [value, setValue] = useState('')
@@ -57,9 +59,12 @@ export function ConsoleView({ onThemeChange, onExit }: ConsoleViewProps) {
             </button>
           </div>
           <div className="screen" ref={screenRef}>
-            {lines.map((line) =>
-              line.kind === 'prompt' ? (
-                <div className="prompt-line" key={line.id}>
+            {lines.map((line, i) => {
+              const isBannerLine = i < BANNER_LINE_COUNT
+              const style = isBannerLine ? ({ '--line-index': i } as React.CSSProperties) : undefined
+              const animClass = isBannerLine ? ' line-in' : ''
+              return line.kind === 'prompt' ? (
+                <div className={`prompt-line${animClass}`} style={style} key={line.id}>
                   <span className="prompt">
                     <b>joaquin</b>@portfolio<span className="dim">:~$</span>
                   </span>
@@ -67,12 +72,13 @@ export function ConsoleView({ onThemeChange, onExit }: ConsoleViewProps) {
                 </div>
               ) : (
                 <div
-                  className={`line out${line.variant ? ` ${line.variant}` : ''}`}
+                  className={`line out${animClass}${line.variant ? ` ${line.variant}` : ''}`}
+                  style={style}
                   key={line.id}
                   dangerouslySetInnerHTML={{ __html: line.content }}
                 />
-              ),
-            )}
+              )
+            })}
           </div>
           <div className="inputrow">
             <span className="prompt">
