@@ -24,14 +24,23 @@
   border: 1px solid var(--border); background: var(--bg3); color: var(--fg);
   padding: 6px 10px; border-radius: 7px; cursor: pointer; font: inherit; font-size: 12px;
   appearance: none; -webkit-appearance: none;
+  /* le avisa al navegador qué paleta de UI nativa usar para el popup del dropdown,
+     evitando que mezcle texto oscuro de un tema claro del SO con nuestro fondo oscuro */
+  color-scheme: var(--os-scheme, dark);
 }
 .select:hover { border-color: var(--fg-dim); }
 .select:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.select option {
+  background-color: var(--bg2);
+  color: var(--fg);
+}
 
 .theme-select {
   display: inline-flex; align-items: center; gap: 7px;
   border: 1px solid var(--border); background: var(--bg3); border-radius: 7px; padding: 0 2px 0 10px;
 }
+.theme-select:focus-within { outline: 2px solid var(--accent); outline-offset: 1px; }
+.theme-select:focus-within .select:focus-visible { outline: none; }
 .theme-select i { width: 9px; height: 9px; border-radius: 50%; display: inline-block; flex-shrink: 0; }
 .theme-select .select { border: none; background: transparent; padding-left: 0; }
 

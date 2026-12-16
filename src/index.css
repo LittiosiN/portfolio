@@ -2,36 +2,43 @@
   --bg: #1e1f29; --bg2: #282a3a; --bg3: #30324a; --fg: #f8f8f2; --fg-dim: #9aa0b0;
   --accent: #8be9fd; --accent2: #ff79c6; --green: #50fa7b; --yellow: #f1fa8c;
   --red: #ff5555; --purple: #bd93f9; --border: #44475a; --cursor: #f8f8f2;
+  --os-scheme: dark;
 }
 :root[data-scheme='nord'] {
   --bg: #2e3440; --bg2: #3b4252; --bg3: #434c5e; --fg: #eceff4; --fg-dim: #8fa0b3;
   --accent: #88c0d0; --accent2: #b48ead; --green: #a3be8c; --yellow: #ebcb8b;
   --red: #bf616a; --purple: #81a1c1; --border: #4c566a; --cursor: #eceff4;
+  --os-scheme: dark;
 }
 :root[data-scheme='solarized-dark'] {
   --bg: #002b36; --bg2: #073642; --bg3: #0a4152; --fg: #eee8d5; --fg-dim: #839496;
   --accent: #2aa198; --accent2: #d33682; --green: #859900; --yellow: #b58900;
   --red: #dc322f; --purple: #6c71c4; --border: #586e75; --cursor: #eee8d5;
+  --os-scheme: dark;
 }
 :root[data-scheme='solarized-light'] {
   --bg: #fdf6e3; --bg2: #eee8d5; --bg3: #e6dfc8; --fg: #073642; --fg-dim: #657b83;
   --accent: #268bd2; --accent2: #d33682; --green: #859900; --yellow: #b58900;
   --red: #dc322f; --purple: #6c71c4; --border: #93a1a1; --cursor: #073642;
+  --os-scheme: light;
 }
 :root[data-scheme='gruvbox'] {
   --bg: #282828; --bg2: #3c3836; --bg3: #45413d; --fg: #ebdbb2; --fg-dim: #a89984;
   --accent: #83a598; --accent2: #d3869b; --green: #b8bb26; --yellow: #fabd2f;
   --red: #fb4934; --purple: #d3869b; --border: #504945; --cursor: #ebdbb2;
+  --os-scheme: dark;
 }
 :root[data-scheme='monokai'] {
   --bg: #272822; --bg2: #3e3d32; --bg3: #49483b; --fg: #f8f8f2; --fg-dim: #a6a28c;
   --accent: #66d9ef; --accent2: #f92672; --green: #a6e22e; --yellow: #e6db74;
   --red: #f92672; --purple: #ae81ff; --border: #49483e; --cursor: #f8f8f2;
+  --os-scheme: dark;
 }
 :root[data-scheme='github-light'] {
   --bg: #ffffff; --bg2: #f6f8fa; --bg3: #eaeef2; --fg: #1f2328; --fg-dim: #59636e;
   --accent: #0969da; --accent2: #8250df; --green: #1a7f37; --yellow: #9a6700;
   --red: #cf222e; --purple: #8250df; --border: #d0d7de; --cursor: #1f2328;
+  --os-scheme: light;
 }
 
 * { box-sizing: border-box; }
