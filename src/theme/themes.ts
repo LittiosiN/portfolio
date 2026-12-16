@@ -1,11 +1,11 @@
 export const THEMES = [
   'dracula',
   'nord',
-  'tokyo-night',
   'gruvbox',
   'monokai',
   'solarized-dark',
   'solarized-light',
+  'github-light',
 ] as const
 
 export type ThemeName = (typeof THEMES)[number]
@@ -13,21 +13,21 @@ export type ThemeName = (typeof THEMES)[number]
 export const THEME_SWATCH: Record<ThemeName, string> = {
   dracula: '#ff79c6',
   nord: '#88c0d0',
-  'tokyo-night': '#7aa2f7',
   gruvbox: '#fabd2f',
   monokai: '#a6e22e',
   'solarized-dark': '#2aa198',
   'solarized-light': '#268bd2',
+  'github-light': '#0969da',
 }
 
 export const THEME_LABEL: Record<ThemeName, string> = {
-  dracula: 'dracula',
-  nord: 'nord',
-  'tokyo-night': 'tokyo night',
-  gruvbox: 'gruvbox',
-  monokai: 'monokai',
-  'solarized-dark': 'sol. dark',
-  'solarized-light': 'sol. light',
+  dracula: 'Dracula',
+  nord: 'Nord',
+  gruvbox: 'Gruvbox',
+  monokai: 'Monokai',
+  'solarized-dark': 'Solarized Dark',
+  'solarized-light': 'Solarized Light',
+  'github-light': 'GitHub Light',
 }
 
 const STORAGE_KEY = 'cv-theme'

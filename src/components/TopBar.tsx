@@ -1,5 +1,5 @@
-import { LANGUAGES, LANGUAGE_LABEL, type Language } from '../language/language'
-import { THEMES, THEME_LABEL, THEME_SWATCH, type ThemeName } from '../theme/themes'
+import { isLanguage, LANGUAGES, LANGUAGE_LABEL, type Language } from '../language/language'
+import { isThemeName, THEMES, THEME_LABEL, THEME_SWATCH, type ThemeName } from '../theme/themes'
 
 interface TopBarProps {
   theme: ThemeName
@@ -28,30 +28,44 @@ export function TopBar({
         <span className="dot g" />
       </div>
       <span className="who">joaquin@portfolio</span>
-      <div className="themebar">
+
+      <select
+        className="select"
+        value={language}
+        onChange={(e) => {
+          const value = e.target.value
+          if (isLanguage(value)) onLanguageChange(value)
+        }}
+        aria-label="Idioma"
+      >
         {LANGUAGES.map((lang) => (
-          <button
-            key={lang}
-            className={`swatch${language === lang ? ' active' : ''}`}
-            onClick={() => onLanguageChange(lang)}
-          >
+          <option key={lang} value={lang}>
             {LANGUAGE_LABEL[lang]}
-          </button>
+          </option>
         ))}
-      </div>
+      </select>
+
       <span className="topbar-sep" />
-      <div className="themebar">
-        {THEMES.map((name) => (
-          <button
-            key={name}
-            className={`swatch${theme === name ? ' active' : ''}`}
-            onClick={() => onThemeChange(name)}
-          >
-            <i style={{ background: THEME_SWATCH[name] }} />
-            {THEME_LABEL[name]}
-          </button>
-        ))}
+
+      <div className="theme-select">
+        <i style={{ background: THEME_SWATCH[theme] }} />
+        <select
+          className="select"
+          value={theme}
+          onChange={(e) => {
+            const value = e.target.value
+            if (isThemeName(value)) onThemeChange(value)
+          }}
+          aria-label="Tema"
+        >
+          {THEMES.map((name) => (
+            <option key={name} value={name}>
+              {THEME_LABEL[name]}
+            </option>
+          ))}
+        </select>
       </div>
+
       <button className="btn" onClick={onDownloadPdf}>
         ⭳ descargar PDF
       </button>

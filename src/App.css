@@ -20,15 +20,20 @@
 .btn:hover { border-color: var(--accent); color: var(--accent); }
 .btn.primary { border-color: var(--accent); color: var(--accent); }
 
-.themebar { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
-.swatch {
-  display: inline-flex; align-items: center; gap: 6px;
-  border: 1px solid var(--border); background: transparent; color: var(--fg-dim);
-  padding: 4px 8px; border-radius: 6px; cursor: pointer; font: inherit; font-size: 11px;
+.select {
+  border: 1px solid var(--border); background: var(--bg3); color: var(--fg);
+  padding: 6px 10px; border-radius: 7px; cursor: pointer; font: inherit; font-size: 12px;
+  appearance: none; -webkit-appearance: none;
 }
-.swatch.active { border-color: var(--accent); color: var(--accent); }
-.swatch:hover { border-color: var(--fg-dim); color: var(--fg); }
-.swatch i { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+.select:hover { border-color: var(--fg-dim); }
+.select:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+
+.theme-select {
+  display: inline-flex; align-items: center; gap: 7px;
+  border: 1px solid var(--border); background: var(--bg3); border-radius: 7px; padding: 0 2px 0 10px;
+}
+.theme-select i { width: 9px; height: 9px; border-radius: 50%; display: inline-block; flex-shrink: 0; }
+.theme-select .select { border: none; background: transparent; padding-left: 0; }
 
 /* ===== NORMAL MODE ===== */
 .normal-view {
