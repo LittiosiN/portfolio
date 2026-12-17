@@ -11,7 +11,7 @@ profile:
 summary: >-
   Desarrollador full stack con <b>más de 20 años</b> de trayectoria, desde Java para mobiles
   en videojuegos hasta arquitecturas modernas con <b>React</b>, <b>TypeScript</b>,
-  <b>Node/NestJS</b> y el uso de <b>IA(Claude)</b>. Más allá de programación, tengo experiencia real diseñando
+  <b>Node/NestJS</b> y el uso de <b>IA (Claude)</b>. Más allá de programación, tengo experiencia real diseñando
   arquitecturas desde cero — decisiones de modelado de datos, migración, autenticación, CI/CD, 
   diseño de API e interfaz de usuario — y en roles de equipo asumí de forma natural responsabilidades
   de mentoring, code review y organización. Capaz de operar como <b>equipo completo</b>
@@ -20,26 +20,40 @@ summary: >-
 
 jobs:
   - id: wmca
-    title: "Consultora de tecnología"
+    title: "HitOcean Software Factory"
     subtitle: "Desarrollador Full Stack"
-    when: "2023 — actualidad"
+    when: "octubre 2024 — actualidad"
     blurb: >-
       Proyecto para una de las principales petroleras del país (https://www.pan-energy.com/): WMCA (Wells Manager Center
-      Asistido), sistema de gestión de pozos.
+      Asistido).
     bullets:
-      - "Desarrollo desde cero de interfaces(microfrontends) del sistema: <b>React 18 + TypeScript + Vite + MUI</b>, con Module Federation."
+      - "Desarrollo de interfaces(microfrontends): <b>React + TypeScript + Vite + MUI</b>, con Module Federation."
+      - "Desarrollo de los microservicios backend: <b>NestJS + TypeORM + PostgreSQL + Docker</b> y <b>Java/Spring Boot</b>."
+      - "Validación de requerimientos y funcionalidades, propuestas de usabilidad y mejoras."
       - "Adopción de <b>React Query</b> para server-state, separado correctamente del estado de UI."
-      - "Lint estricto y testing con <b>Vitest</b>; mantenimiento de un módulo legacy heredado de mayor complejidad."
-      - "Trabajo en los microservicios backend del sistema: <b>Java/Spring Boot</b> y <b>NestJS + TypeORM + PostgreSQL</b>."
+      - "Lint estricto y testing con <b>Vitest</b>."
+      - "Mantenimiento de un módulo legacy heredado de mayor complejidad."
+    tags: [React, TypeScript, Vite, NestJS, Java, Docker, PostgreSQL, TypeORM, Spring Boot, Vitest]
+
+  - id: ambigu-shopery
+    title: "HitOcean Software Factory"
+    subtitle: "Desarrollador Frontend"
+    when: "2024 — octubre 2024"
+    blurb: >-
+      Dos proyectos, participé del desarrollo de interfaces de usuario, componentes y mantenimiento de backoffice
+      en Shopery para <b>Sukarne</b> (https://www.sukarne.com/) y para <b>Ambigu</b> (https://ambigu.app/index.html).
+    bullets:
+      - "Desarrollo de interfaces de usuario y componentes: <b>React + TypeScript + Next.js + Styled Components + Storybook</b>."
+      - "Mantenimiento de backoffice: <b>React + Express + MUI</b>."
+      - "Lint estricto y testing con <b>Jest</b>"
     tags: [React, TypeScript, Vite, NestJS, Java, Docker, PostgreSQL]
 
   - id: newsroom
     title: "Proyecto independiente"
-    subtitle: "Arquitecto & Desarrollador Full Stack"
-    when: "2022 — actualidad"
+    subtitle: "Arquitecto & Desarrollador"
+    when: "fines 2023 — actualidad"
     blurb: >-
-      Diseño y sostenimiento autónomo de la infraestructura completa de un medio digital
-      (16.000+ artículos).
+      Diseño y sostenimiento de la infraestructura y componentes de un medio digital.
     bullets:
       - "Diseñé una arquitectura propia de <b>tres servicios</b>: API (Node/Express/MongoDB), panel de administración (Next.js/React) y sitio público (Gatsby)."
       - "Definí un esquema de autenticación en <b>dos niveles</b>, con rate limiting consciente de proxy reverso."
@@ -47,24 +61,24 @@ jobs:
       - "Armé la migración de <b>más de 16.000 artículos</b> desde un sistema legacy, con scripts idempotentes y reversables."
       - "Implementé un flujo de deploy: el panel dispara y monitorea pipelines de <b>CI/CD</b> desde la propia interfaz."
       - "Relevé la dinámica real de trabajo de los usuarios editoriales (edición de notas y armado de portada) y diseñé en consecuencia un <b>puente de previsualización</b> entre el panel y el sitio público, reutilizando sus componentes reales en lugar de duplicarlos, más un editor de portada con <b>drag & drop</b> que replica cómo piensan el armado de tapa un editor o diagramador."
-    tags: [Node.js, MongoDB, Next.js, Gatsby, GCP, Firebase, Docker]
+    tags: [Nodejs, MongoDB, Nextjs, Gatsby, GCP, Firebase, Docker]
     moreDetail: >-
       SEO técnico avanzado (sitemap con lastmod real por artículo, sitemap específico para
       Google News, feed RSS, metadata Open Graph/JSON-LD) y estrategia de PWA con cacheo
       consciente del tipo de contenido. Sostengo también, de forma autónoma, la infraestructura
-      productiva completa (VPS, pipelines de CI/CD, servicios cloud), habiendo liderado antes
-      el reemplazo de una generación previa de esta misma infraestructura.
+      productiva completa (VPS, pipelines de CI/CD, servicios cloud), habiendo sostenido y luego migrado
+      una generación previa de esta misma infraestructura.
 
   - id: fravega
     title: "Frávega"
     subtitle: "Desarrollador Full Stack"
-    when: "2019 — 2023"
-    blurb: "Backoffice y aplicación principal del Marketplace de Frávega."
+    when: "2019 — finales 2023"
+    blurb: "Backoffice Marketplace de Frávega."
     bullets:
-      - "Referente técnico informal del equipo: <b>onboarding, seguimiento y code review</b> de nuevos integrantes."
-      - "Definición de criterios de manejo de errores, estado y patrones de diseño del equipo."
-      - "Lideré la <b>migración a TypeScript</b> de los servicios de backoffice y la actualización de Next.js."
-    tags: [React, Next.js, NestJS, GraphQL, MongoDB]
+      - "Uno de los referente técnico del equipo: <b>onboarding, seguimiento y code review</b> de nuevos integrantes."
+      - "Participé de la definición de criterios de manejo de errores, estado y patrones de diseño del equipo."
+      - "Trabajé en la <b>migración a TypeScript</b> de los servicios de backoffice y la actualización de Next.js."
+    tags: [React, Next.js, NestJS, GraphQL, MongoDB, Docker]
 
 earlyCareer:
   - when: "2004—2006"
