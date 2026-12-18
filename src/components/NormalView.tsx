@@ -40,7 +40,7 @@ export function NormalView({ language, onEnterConsole }: NormalViewProps) {
               </div>
               <div className="when">{job.when}</div>
             </div>
-            <p className="blurb dim">{job.blurb}</p>
+            <Html as="p" className="blurb dim" html={job.blurb} />
             <ul>
               {job.bullets.map((bullet, i) => (
                 <Html as="li" key={i} html={bullet} />
@@ -56,7 +56,7 @@ export function NormalView({ language, onEnterConsole }: NormalViewProps) {
             {job.moreDetail && (
               <details className="more">
                 <summary>{ui.seeMoreDetail}</summary>
-                <div className="inner">{job.moreDetail}</div>
+                <Html as="div" className="inner" html={job.moreDetail} />
               </details>
             )}
           </div>
