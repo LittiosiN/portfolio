@@ -88,6 +88,7 @@ skills:
   Backend: [Node.js, Express, NestJS, GraphQL, Java, Spring Boot]
   Data: [MongoDB, Mongoose, PostgreSQL, TypeORM]
   "Infra / DevOps": [Docker, GitHub Actions, GitLab CI/CD, Jenkins, GCP, Firebase, Linux/VPS]
+  "Currently learning": [Rust]
 
 education:
   - "TODO: translate (Technical Programmer — ...)"

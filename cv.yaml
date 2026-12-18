@@ -115,6 +115,7 @@ skills:
   Backend: [Node.js, Express, NestJS, GraphQL, Java, Spring Boot, PHP]
   Datos: [MongoDB, Mongoose, PostgreSQL, TypeORM]
   "Infra / DevOps": [Docker, GitHub Actions, GitLab CI/CD, Jenkins, GCP, Firebase, Linux/VPS]
+  "En aprendizaje": [Rust]
 
 education:
   - "Técnico Programador — E.T. Nº3 María Sánchez de Thompson (1999—2004)"
