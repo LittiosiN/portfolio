@@ -36,6 +36,14 @@ export function isThemeName(value: string): value is ThemeName {
   return (THEMES as readonly string[]).includes(value)
 }
 
+function prefersLightOs(): boolean {
+  try {
+    return window.matchMedia('(prefers-color-scheme: light)').matches
+  } catch {
+    return false
+  }
+}
+
 export function loadStoredTheme(): ThemeName {
   try {
     const saved = localStorage.getItem(STORAGE_KEY)
@@ -43,7 +51,8 @@ export function loadStoredTheme(): ThemeName {
   } catch {
     // localStorage puede no estar disponible (modo privado, etc.)
   }
-  return 'dracula'
+  // sin preferencia guardada: usar el modo claro/oscuro del sistema operativo
+  return prefersLightOs() ? 'github-light' : 'nord'
 }
 
 export function persistTheme(name: ThemeName) {

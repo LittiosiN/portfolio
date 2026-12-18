@@ -4,12 +4,19 @@
   display: flex; align-items: center; gap: 10px; flex-wrap: wrap;
   padding: 12px 16px; background: var(--bg2); border-bottom: 1px solid var(--border);
 }
-.topbar .dots { display: flex; gap: 6px; }
-.dot { width: 11px; height: 11px; border-radius: 50%; }
-.dot.r { background: #ff5f56; }
-.dot.y { background: #ffbd2e; }
-.dot.g { background: #27c93f; }
 .topbar .who { color: var(--fg-dim); font-size: 12.5px; margin-right: auto; }
+.block-cursor {
+  display: inline-block; width: 8px; height: 14px; margin-left: 2px;
+  background: var(--cursor); vertical-align: -2px;
+  animation: block-cursor-blink 1s step-end infinite;
+}
+@media (prefers-reduced-motion: reduce) {
+  .block-cursor { animation: none; }
+}
+@keyframes block-cursor-blink {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
 .topbar-sep { width: 1px; align-self: stretch; background: var(--border); margin: 2px 2px; }
 .btn {
   display: inline-flex; align-items: center; gap: 6px;

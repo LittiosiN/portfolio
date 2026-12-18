@@ -22,12 +22,7 @@ export function TopBar({
 }: TopBarProps) {
   return (
     <div className="topbar no-print">
-      <div className="dots">
-        <span className="dot r" />
-        <span className="dot y" />
-        <span className="dot g" />
-      </div>
-      <span className="who">joaquin@portfolio</span>
+      <span className="who">joaquin@portfolio<span className="block-cursor" aria-hidden="true" /></span>
 
       <select
         className="select"
