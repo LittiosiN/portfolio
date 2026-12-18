@@ -9,9 +9,9 @@ profile:
   linkedin: "https://linkedin.com/in/joaquin-ignacio-abelleira-iglesias-a30332193"
 
 summary: >-
-  Desarrollador full stack con <b>más de 20 años</b> de trayectoria, desde Java para mobiles
+  Desarrollador full stack con <b>más de 20 años</b> de experiencia, desde Java para mobiles
   en videojuegos hasta arquitecturas modernas con <b>React</b>, <b>TypeScript</b>,
-  <b>Node/NestJS</b> y el uso de <b>IA (Claude)</b>. Más allá de programación, tengo experiencia real diseñando
+  <b>Node/NestJS</b> y el uso de <b>IA (Claude)</b>. Tengo experiencia real diseñando
   arquitecturas desde cero — decisiones de modelado de datos, migración, autenticación, CI/CD, 
   diseño de API e interfaz de usuario — y en roles de equipo asumí de forma natural responsabilidades
   de mentoring, code review y organización. Capaz de operar como <b>equipo completo</b>
@@ -81,16 +81,16 @@ jobs:
     tags: [React, Next.js, NestJS, GraphQL, MongoDB, Docker]
 
 earlyCareer:
-  - when: "2004—2006"
-    text: "Consultora — Lotus Notes/LotusScript, clientes Banco Macro y Danone."
-  - when: "2006—2009"
-    text: "Gameloft — porting de videojuegos J2ME para mercado norteamericano (Sidekick Slide) y BlackBerry, dentro del equipo dedicado a las certificaciones más estrictas del cliente."
-  - when: "2009"
-    text: "TGV — desarrollo Java/J2EE para un sistema de un organismo de la ONU."
-  - when: "2009—2010"
+  - when: "2011—2015"
+    text: "Acro Soluciones (cofundador) — soluciones a medida en PHP y gestión de contenidos (Alfresco CMS), cliente destacado Medife."
+  - when: "2010—2011"
     text: "Etermax — app de compra/venta de instrumentos financieros para BlackBerry, J2ME."
-  - when: "2010—2015"
-    text: "Acro Soluciones (cofundador) — soluciones a medida en PHP y gestión de contenidos (Alfresco CMS), cliente Medife."
+  - when: "2009-2010"
+    text: "TGV — desarrollo Java/J2EE para un sistema de un organismo de la ONU."
+  - when: "2007—2009"
+    text: "Gameloft — porting de videojuegos J2ME para mercado norteamericano (Sidekick Slide) y BlackBerry, dentro del equipo dedicado a las certificaciones más estrictas del cliente."
+  - when: "2005—2007"
+    text: "Consultora ITCON — Lotus Notes/LotusScript, clientes Banco Macro y Danone."
 
 projects:
   - id: newsroom-stack
@@ -111,8 +111,8 @@ projects:
       - "ESLint estricto, Vitest nativo, CI en GitLab con gate de npm audit"
 
 skills:
-  Frontend: [React, TypeScript, Next.js, Gatsby, MUI, Redux Toolkit, React Query, Module Federation]
-  Backend: [Node.js, Express, NestJS, GraphQL, Java, Spring Boot]
+  Frontend: [React, TypeScript, Next.js, Gatsby, MUI, Redux, Module Federation, Jest, tailwind]
+  Backend: [Node.js, Express, NestJS, GraphQL, Java, Spring Boot, PHP]
   Datos: [MongoDB, Mongoose, PostgreSQL, TypeORM]
   "Infra / DevOps": [Docker, GitHub Actions, GitLab CI/CD, Jenkins, GCP, Firebase, Linux/VPS]
 
