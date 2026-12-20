@@ -142,7 +142,14 @@ const html = `
 
 mkdirSync(join(root, 'public'), { recursive: true })
 
-const browser = await puppeteer.launch({ headless: true })
+// --no-sandbox es necesario en CI (GitHub Actions / contenedores sin permisos de
+// user-namespace para el sandbox de Chrome). Es seguro acá porque el HTML que
+// renderizamos es generado por nosotros mismos a partir de cv.yaml, nunca contenido
+// de terceros no confiable.
+const browser = await puppeteer.launch({
+  headless: true,
+  args: ['--no-sandbox', '--disable-setuid-sandbox'],
+})
 const page = await browser.newPage()
 await page.setContent(html, { waitUntil: 'networkidle0' })
 await page.pdf({
