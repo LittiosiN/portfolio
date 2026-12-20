@@ -1,5 +1,5 @@
 import { useCallback, useMemo, useRef, useState } from 'react'
-import { buildFS, buildProyectos } from '../../data/consoleFs'
+import { buildFS } from '../../data/consoleFs'
 import type { Language } from '../../language/language'
 import { THEMES, isThemeName, type ThemeName } from '../../theme/themes'
 
@@ -14,15 +14,12 @@ const AUTOCOMPLETE_LIST = [
   'help',
   'whoami',
   'ls',
-  'ls proyectos/',
   'cat experiencia.md',
   'cat experiencia-temprana.md',
   'cat formacion.md',
   'cat ia-workflow.md',
   'cat liderazgo.md',
   'cat contacto.txt',
-  'cat proyectos/newsroom-stack',
-  'cat proyectos/wmca',
   'theme dracula',
   'theme nord',
   'clear',
@@ -35,9 +32,7 @@ const HELP_GRID = [
   ['help', 'esta ayuda'],
   ['whoami', 'quién soy'],
   ['ls', 'listar archivos del directorio actual'],
-  ['ls proyectos/', 'listar proyectos técnicos'],
   ['cat &lt;archivo&gt;', 'mostrar contenido (ej: cat experiencia.md)'],
-  ['cat proyectos/&lt;nombre&gt;', 'detalle de un proyecto'],
   ['theme &lt;nombre&gt;', 'cambiar tema'],
   ['clear', 'limpiar la pantalla'],
   ['exit', 'volver a la vista normal'],
@@ -56,7 +51,6 @@ export function useTerminal(language: Language, onThemeChange: (name: ThemeName)
   const historyIdx = useRef(0)
 
   const FS = useMemo(() => buildFS(language), [language])
-  const PROYECTOS = useMemo(() => buildProyectos(language), [language])
 
   const push = useCallback((content: string, kind: TerminalLine['kind'] = 'output', variant?: TerminalLine['variant']) => {
     setLines((prev) => [...prev, { id: nextId(), kind, content, variant }])
@@ -79,14 +73,10 @@ export function useTerminal(language: Language, onThemeChange: (name: ThemeName)
   }, [push])
 
   const runLs = useCallback(
-    (path: string) => {
-      if (path === 'proyectos/' || path === 'proyectos') {
-        push(Object.keys(PROYECTOS).map((k) => `<span class="h2">${k}</span>`).join('   '))
-        return
-      }
-      push(Object.keys(FS).map((k) => `<span class="ok">${k}</span>`).join('   ') + '   <span class="h2">proyectos/</span>')
+    () => {
+      push(Object.keys(FS).map((k) => `<span class="ok">${k}</span>`).join('   '))
     },
-    [push, FS, PROYECTOS],
+    [push, FS],
   )
 
   const runCat = useCallback(
@@ -95,19 +85,13 @@ export function useTerminal(language: Language, onThemeChange: (name: ThemeName)
         push('cat: falta el nombre de archivo', 'output', 'warn')
         return
       }
-      if (arg.startsWith('proyectos/')) {
-        const key = arg.slice('proyectos/'.length)
-        if (PROYECTOS[key]) push(PROYECTOS[key])
-        else push(`cat: proyectos/${key}: no existe. Probá: ls proyectos/`, 'output', 'bad')
-        return
-      }
       if (FS[arg]) {
         push(FS[arg])
         return
       }
       push(`cat: ${arg}: no existe. Probá: ls`, 'output', 'bad')
     },
-    [push, FS, PROYECTOS],
+    [push, FS],
   )
 
   const runTheme = useCallback(
@@ -146,7 +130,7 @@ export function useTerminal(language: Language, onThemeChange: (name: ThemeName)
           clear()
           return
         case 'ls':
-          runLs(arg)
+          runLs()
           break
         case 'cat':
           runCat(arg)

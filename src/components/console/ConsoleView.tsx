@@ -99,7 +99,7 @@ export function ConsoleView({ language, onThemeChange, onExit }: ConsoleViewProp
             />
           </div>
           <div className="hint">
-            tab: autocompletar · ↑/↓: historial · probá: whoami · ls · cat experiencia.md · cat proyectos/wmca
+            tab: autocompletar · ↑/↓: historial · probá: whoami · ls · cat experiencia.md
           </div>
         </div>
       </div>

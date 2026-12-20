@@ -12,7 +12,7 @@ interface NormalViewProps {
 export function NormalView({ language, onEnterConsole }: NormalViewProps) {
   const cv = useMemo(() => getCvData(language), [language])
   const ui = useMemo(() => getUiStrings(language), [language])
-  const { profile, summary, jobs, earlyCareer, projects, aiWorkflow, leadership, skills, education } = cv
+  const { profile, summary, jobs, earlyCareer, aiWorkflow, leadership, skills, education } = cv
 
   return (
     <div className="normal-view">
@@ -73,24 +73,6 @@ export function NormalView({ language, onEnterConsole }: NormalViewProps) {
             ))}
           </div>
         </details>
-      </section>
-
-      <section className="block">
-        <h2>{ui.featuredProjects}</h2>
-        <div className="projgrid">
-          {projects.map((project) => (
-            <div className="card" key={project.id}>
-              <h3>{project.name}</h3>
-              <p>{project.subtitle}</p>
-              <ul className="checks">
-                {project.checks.map((check, i) => (
-                  <Html as="li" key={i} html={check} />
-                ))}
-              </ul>
-              {project.note && <p className="dim note">{project.note}</p>}
-            </div>
-          ))}
-        </div>
       </section>
 
       <section className="block">

@@ -23,14 +23,6 @@ export interface EarlyItem {
   text: string
 }
 
-export interface Project {
-  id: string
-  name: string
-  subtitle: string
-  checks: string[]
-  note?: string
-}
-
 export interface CvData {
   profile: {
     name: string
@@ -42,7 +34,6 @@ export interface CvData {
   summary: string
   jobs: Job[]
   earlyCareer: EarlyItem[]
-  projects: Project[]
   skills: Record<string, string[]>
   education: string[]
   aiWorkflow: {

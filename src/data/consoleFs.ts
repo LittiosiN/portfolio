@@ -25,8 +25,7 @@ export function buildFS(language: Language): Record<string, string> {
     'experiencia.md':
       `<span class="h1"># Experiencia</span>\n\n` +
       jobs.map(jobToConsole).join('\n\n') +
-      `\n\n<span class="dim">ver también:</span> <span class="ok">cat experiencia-temprana.md</span>\n` +
-      `<span class="dim">ver proyectos:</span> <span class="ok">ls proyectos/</span>`,
+      `\n\n<span class="dim">ver también:</span> <span class="ok">cat experiencia-temprana.md</span>`,
 
     'experiencia-temprana.md':
       `<span class="h1"># Inicios de carrera (2004—2015)</span>\n\n` +
@@ -47,16 +46,4 @@ export function buildFS(language: Language): Record<string, string> {
 
     'contacto.txt': `email    ${profile.email}\nlinkedin ${profile.linkedin.replace('https://', '')}\nubicación ${profile.location.split('·')[0].trim()}`,
   }
-}
-
-export function buildProyectos(language: Language): Record<string, string> {
-  const { projects } = getCvData(language)
-
-  return Object.fromEntries(
-    projects.map((p) => {
-      const checks = p.checks.map((c) => `  <span class="ok">✓</span> ${c}`).join('\n')
-      const note = p.note ? `\n  <span class="dim">(${p.note})</span>` : ''
-      return [p.id, `<span class="h2">${p.name}</span> <span class="dim">— ${p.subtitle}</span>\n${checks}${note}`]
-    }),
-  )
 }

@@ -65,24 +65,6 @@ earlyCareer:
   - when: "2010—2015"
     text: "TODO: translate"
 
-projects:
-  - id: newsroom-stack
-    name: "Newsroom Stack"
-    subtitle: "TODO: translate subtitle"
-    checks:
-      - "TODO: translate check 1"
-      - "TODO: translate check 2"
-      - "TODO: translate check 3"
-    note: "TODO: translate note."
-
-  - id: wmca
-    name: "WMCA"
-    subtitle: "TODO: translate subtitle"
-    checks:
-      - "TODO: translate check 1"
-      - "TODO: translate check 2"
-      - "TODO: translate check 3"
-
 skills:
   Frontend: [React, TypeScript, Next.js, Gatsby, MUI, Redux Toolkit, React Query, Module Federation]
   Backend: [Node.js, Express, NestJS, GraphQL, Java, Spring Boot]

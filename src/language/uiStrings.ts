@@ -5,7 +5,6 @@ export interface UiStrings {
   experience: string
   seeMoreDetail: string
   seeEarlyCareer: string
-  featuredProjects: string
   techStack: string
   educationLanguages: string
   consoleCta: string
@@ -18,7 +17,6 @@ const UI_STRINGS: Record<Language, UiStrings> = {
     experience: 'Experiencia',
     seeMoreDetail: 'ver más detalle técnico',
     seeEarlyCareer: 'ver inicios de carrera (2004 — 2015)',
-    featuredProjects: 'Proyectos técnicos destacados',
     techStack: 'Stack técnico',
     educationLanguages: 'Formación & idiomas',
     consoleCta: '¿Te gusta explorar? Hay una versión navegable por línea de comandos, con el mismo contenido.',
@@ -29,7 +27,6 @@ const UI_STRINGS: Record<Language, UiStrings> = {
     experience: 'Experience',
     seeMoreDetail: 'see more technical detail',
     seeEarlyCareer: 'see early career (2004 — 2015)',
-    featuredProjects: 'Featured technical projects',
     techStack: 'Tech stack',
     educationLanguages: 'Education & languages',
     consoleCta: 'Feeling curious? There is a command-line navigable version with the same content.',

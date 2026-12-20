@@ -94,24 +94,6 @@ earlyCareer:
   - when: "2005—2007"
     text: "Consultora ITCON — Lotus Notes/LotusScript, clientes Banco Macro y Danone."
 
-projects:
-  - id: newsroom-stack
-    name: "Newsroom Stack"
-    subtitle: "Plataforma editorial propia · proyecto independiente · 2016—actualidad"
-    checks:
-      - "Arquitectura integral: API (Node/Express/Mongo) + panel CMS (Next.js/React) + sitio público (Gatsby)"
-      - "Dispara y monitorea deploys de <b>CI/CD</b> desde la propia UI del panel"
-      - "<b>~16.000 artículos</b> migrados con scripts idempotentes y reversables"
-    note: "En preparación: demo pública con datos de ejemplo."
-
-  - id: wmca
-    name: "WMCA"
-    subtitle: "Wells Manager Center Asistido · sistema corporativo · 2023—actualidad"
-    checks:
-      - "Frontend en microfrontends: <b>React 18 · Vite 7 · MUI 7</b> · Module Federation"
-      - "Microservicios <b>NestJS + TypeORM + PostgreSQL</b> y <b>Java/Spring Boot</b>"
-      - "ESLint estricto, Vitest nativo, CI en GitLab con gate de npm audit"
-
 skills:
   Frontend: [React, TypeScript, Next.js, Gatsby, MUI, Redux, Module Federation, Jest, tailwind]
   Backend: [Node.js, Express, NestJS, GraphQL, Java, Spring Boot, PHP]
@@ -127,17 +109,14 @@ education:
 aiWorkflow:
   heading: "Flujo de trabajo potenciado por IA"
   bullets:
-    - "Delego investigación y diagnóstico de código en paralelo (sub-agentes) para analizar arquitecturas completas antes de tomar decisiones de diseño."
+    - "Delego investigación y diagnóstico de código en paralelo (sub-agentes) para ayudar a analizar arquitecturas completas antes de tomar decisiones de diseño."
     - "Planificación conjunta de features y refactors de arquitectura antes de escribir código."
-    - "Generación y revisión de scripts de migración de datos en producción (idempotentes, con modo dry-run por defecto)."
     - "Debugging asistido sobre bases de código grandes y heredadas."
     - "Formación específica en MCP (Model Context Protocol) y arquitecturas de agentes vía programas educativos de Anthropic."
-    - "Este mismo CV y su sitio interactivo fueron construidos íntegramente con este flujo de trabajo."
 
 leadership:
   heading: "Liderazgo, análisis de producto y colaboración"
   bullets:
-    - "Experiencia coordinando equipos de trabajo múltiples en paralelo, cuidando la sincronía y la comunicación fluida entre personas con roles distintos."
+    - "Experiencia coordinando equipos de trabajo, cuidando la sincronía y la comunicación fluida entre personas con roles distintos."
     - "Relevamiento de requerimientos y análisis de casos de uso reales: antes de escribir código, estudio la dinámica concreta del trabajo diario del usuario para diseñar en función de eso, no al revés."
-    - "Rol habitual de referencia técnica informal dentro de los equipos: mentoring, onboarding y definición de criterios compartidos, sin necesidad de un título formal de liderazgo."
-    - "Perfil orientado a que el trabajo en equipo funcione y las cosas se terminen bien — prioridad en la calidad y la sintonía del equipo por sobre la autoridad jerárquica."
+    - "Referencia técnica dentro de los equipos: mentoring, onboarding y definición de criterios compartidos."
