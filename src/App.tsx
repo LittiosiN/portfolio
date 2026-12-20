@@ -16,10 +16,9 @@ function App() {
   const toggleConsole = useCallback(() => setConsoleActive((v) => !v), [])
 
   const downloadPdf = useCallback(() => {
-    setConsoleActive(false)
-    // el cambio de vista necesita un tick de render antes de abrir el diálogo de impresión
-    setTimeout(() => window.print(), 50)
-  }, [])
+    const file = language === 'en' ? 'cv-joaquin-abelleira-en.pdf' : 'cv-joaquin-abelleira.pdf'
+    window.open(`${import.meta.env.BASE_URL}${file}`, '_blank', 'noopener')
+  }, [language])
 
   return (
     <>

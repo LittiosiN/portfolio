@@ -126,14 +126,14 @@ export function NormalView({ language, onEnterConsole }: NormalViewProps) {
         </div>
       </section>
 
-      <div className="cta-console no-print">
+      <div className="cta-console">
         <p>{ui.consoleCta}</p>
         <button className="btn primary" onClick={onEnterConsole}>
           {ui.consoleCtaButton}
         </button>
       </div>
 
-      <footer className="fsig no-print">{ui.footer}</footer>
+      <footer className="fsig">{ui.footer}</footer>
     </div>
   )
 }

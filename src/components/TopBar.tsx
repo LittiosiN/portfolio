@@ -21,7 +21,7 @@ export function TopBar({
   onDownloadPdf,
 }: TopBarProps) {
   return (
-    <div className="topbar no-print">
+    <div className="topbar">
       <span className="who">joaquin@portfolio<span className="block-cursor" aria-hidden="true" /></span>
 
       <select

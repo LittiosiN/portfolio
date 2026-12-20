@@ -12,8 +12,12 @@ export interface Job {
   title: string
   subtitle: string
   when: string
+  /** Fecha normalizada (mes+año estándar) para el PDF, más amigable para ATS. */
+  whenPdf: string
   blurb: string
   bullets: string[]
+  /** Índices de `bullets` a incluir en el PDF (versión recortada para 1-2 páginas). */
+  pdfBulletIndices: number[]
   tags: string[]
   moreDetail?: string
 }

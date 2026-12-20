@@ -12,6 +12,11 @@ dist
 dist-ssr
 *.local
 
+# PDFs generados por npm run pdf/pdf:en (ver scripts/generate-pdf.mjs) —
+# se regeneran en cada build, no hace falta versionarlos
+public/cv-joaquin-abelleira.pdf
+public/cv-joaquin-abelleira-en.pdf
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

@@ -24,6 +24,7 @@ jobs:
     title: "HitOcean Software Factory"
     subtitle: "Full Stack Developer"
     when: "October 2024 — present"
+    whenPdf: "Oct 2024 — Present"
     blurb: >-
       Project for one of the country's leading oil companies (https://www.pan-energy.com/): WMCA (Wells Manager Center
       Assisted).
@@ -36,11 +37,13 @@ jobs:
       - "Maintenance of a legacy module of greater complexity."
       - "Improved code quality and reliability compared to how the client's previous repos were maintained: fewer typing errors, consistent testing, an updated stack, and a build process that mitigates vulnerabilities."
     tags: [React, TypeScript, Vite, NestJS, Java, Docker, PostgreSQL, TypeORM, Spring Boot, Vitest]
+    pdfBulletIndices: [0, 1, 6]
 
   - id: ambigu-shopery
     title: "HitOcean Software Factory"
     subtitle: "Frontend Developer"
     when: "2024 — October 2024"
+    whenPdf: "Jan 2024 — Oct 2024"
     blurb: >-
       Two projects, I took part in developing user interfaces, components, and backoffice maintenance
       on Shopery for <b>Sukarne</b> (https://www.sukarne.com/) and for <b>Ambigu</b> (https://ambigu.app/index.html).
@@ -49,11 +52,13 @@ jobs:
       - "Backoffice maintenance: <b>React + Express + MUI</b>."
       - "Strict linting and testing with <b>Jest</b>."
     tags: [React, TypeScript, Vite, NestJS, Java, Docker, PostgreSQL]
+    pdfBulletIndices: [0, 1]
 
   - id: newsroom
     title: "Independent project"
     subtitle: "Architect & Developer"
     when: "late 2023 — present"
+    whenPdf: "Dec 2023 — Present"
     blurb: >-
       Design and maintenance of the infrastructure and components of a digital media outlet.
     bullets:
@@ -64,6 +69,7 @@ jobs:
       - "Implemented a deploy flow: the admin panel triggers and monitors <b>CI/CD</b> pipelines from its own interface."
       - "Surveyed the real day-to-day workflow of editorial users (editing articles and building the front page) and, based on that, designed a <b>preview bridge</b> between the admin panel and the public site, reusing its real components instead of duplicating them, plus a front-page editor with <b>drag & drop</b> that mirrors how an editor or layout designer thinks about building a front page."
     tags: [Nodejs, MongoDB, Nextjs, Gatsby, GCP, Firebase, Docker]
+    pdfBulletIndices: [0, 3, 5]
     moreDetail: >-
       Advanced technical SEO (sitemap with real per-article lastmod, a dedicated sitemap for
       Google News, RSS feed, Open Graph/JSON-LD metadata) and a PWA strategy with content-aware
@@ -75,12 +81,14 @@ jobs:
     title: "Frávega"
     subtitle: "Full Stack Developer"
     when: "2019 — late 2023"
+    whenPdf: "2019 — Dec 2023"
     blurb: "Frávega Marketplace backoffice."
     bullets:
       - "One of the team's technical go-to people: <b>onboarding, follow-up, and code review</b> for new team members."
       - "Took part in defining the team's criteria for error handling, state management, and design patterns."
       - "Worked on the <b>TypeScript migration</b> of the backoffice services and the Next.js upgrade."
     tags: [React, Next.js, NestJS, GraphQL, MongoDB, Docker]
+    pdfBulletIndices: [0, 2]
 
 earlyCareer:
   - when: "2011—2015"
