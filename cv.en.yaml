@@ -1,96 +1,122 @@
-# English version — TODO: translate each field below (same structure as cv.yaml).
+# English version — mirrors cv.yaml structure and content.
 # Bold text inside a string is written as simple HTML: <b>text</b>.
 
 profile:
   name: "Joaquín Ignacio Abelleira Iglesias"
-  role: "Senior Software Engineer — React/TypeScript · Node/NestJS · Java"
+  role: "Senior Software Engineer — React/TypeScript · Node/NestJS · Java · Applied AI (Claude Code)"
   location: "Buenos Aires, Argentina · 20+ years of software development experience"
   email: "joaquinabelleira@gmail.com"
   linkedin: "https://linkedin.com/in/joaquin-ignacio-abelleira-iglesias-a30332193"
 
 summary: >-
-  TODO: translate summary.
+  Software engineer with <b>over 20 years</b> of experience, from Java for mobile
+  games to modern architectures with <b>React</b>, <b>TypeScript</b>,
+  <b>Node/NestJS</b>, and the use of <b>AI (Claude)</b>. I have real experience designing
+  architectures from scratch — data modeling, migrations, authentication, CI/CD,
+  API design and user interface decisions — and in team settings I've naturally taken on
+  mentoring, code review, and organizational responsibilities. Able to operate as a
+  <b>full team</b> when needed — from design to production infrastructure maintenance —
+  without depending on other roles to make technical decisions end to end.
+  Currently deepening my knowledge of <b>Rust</b>, to get back closer to low-level and performance work.
 
 jobs:
   - id: wmca
-    title: "TODO: translate title"
-    subtitle: "TODO: translate subtitle"
-    when: "2023 — present"
+    title: "HitOcean Software Factory"
+    subtitle: "Full Stack Developer"
+    when: "October 2024 — present"
     blurb: >-
-      TODO: translate blurb.
+      Project for one of the country's leading oil companies (https://www.pan-energy.com/): WMCA (Wells Manager Center
+      Assisted).
     bullets:
-      - "TODO: translate bullet 1"
-      - "TODO: translate bullet 2"
-      - "TODO: translate bullet 3"
-      - "TODO: translate bullet 4"
-    tags: [React, TypeScript, Vite, NestJS, Java, Docker]
+      - "Development of interfaces (microfrontends): <b>React + TypeScript + Vite + MUI</b>, with Module Federation."
+      - "Development of backend microservices: <b>NestJS + TypeORM + PostgreSQL + Docker</b> and <b>Java/Spring Boot</b>."
+      - "Requirement and functionality validation, usability proposals and improvements."
+      - "Adoption of <b>React Query</b> for server-state, correctly separated from UI state."
+      - "Strict linting and testing with <b>Vitest</b>."
+      - "Maintenance of a legacy module of greater complexity."
+      - "Improved code quality and reliability compared to how the client's previous repos were maintained: fewer typing errors, consistent testing, an updated stack, and a build process that mitigates vulnerabilities."
+    tags: [React, TypeScript, Vite, NestJS, Java, Docker, PostgreSQL, TypeORM, Spring Boot, Vitest]
+
+  - id: ambigu-shopery
+    title: "HitOcean Software Factory"
+    subtitle: "Frontend Developer"
+    when: "2024 — October 2024"
+    blurb: >-
+      Two projects, I took part in developing user interfaces, components, and backoffice maintenance
+      on Shopery for <b>Sukarne</b> (https://www.sukarne.com/) and for <b>Ambigu</b> (https://ambigu.app/index.html).
+    bullets:
+      - "Development of user interfaces and components: <b>React + TypeScript + Next.js + Styled Components + Storybook</b>."
+      - "Backoffice maintenance: <b>React + Express + MUI</b>."
+      - "Strict linting and testing with <b>Jest</b>."
+    tags: [React, TypeScript, Vite, NestJS, Java, Docker, PostgreSQL]
 
   - id: newsroom
-    title: "TODO: translate title"
-    subtitle: "TODO: translate subtitle"
-    when: "2016 — present"
+    title: "Independent project"
+    subtitle: "Architect & Developer"
+    when: "late 2023 — present"
     blurb: >-
-      TODO: translate blurb.
+      Design and maintenance of the infrastructure and components of a digital media outlet.
     bullets:
-      - "TODO: translate bullet 1"
-      - "TODO: translate bullet 2"
-      - "TODO: translate bullet 3"
-      - "TODO: translate bullet 4"
-      - "TODO: translate bullet 5"
-      - "TODO: translate bullet 6"
-    tags: [Node.js, MongoDB, Next.js, Gatsby, GCP, Firebase]
+      - "Designed a <b>three-service</b> architecture of my own: API (Node/Express/MongoDB), admin panel (Next.js/React), and public site (Gatsby)."
+      - "Defined a <b>two-tier</b> authentication scheme, with reverse-proxy-aware rate limiting."
+      - "Designed a data model with unique slugs, automatic redirects for articles, and last-publish snapshots for editorial diffing."
+      - "Built the migration of <b>over 16,000 articles</b> from a legacy system, with idempotent, reversible scripts."
+      - "Implemented a deploy flow: the admin panel triggers and monitors <b>CI/CD</b> pipelines from its own interface."
+      - "Surveyed the real day-to-day workflow of editorial users (editing articles and building the front page) and, based on that, designed a <b>preview bridge</b> between the admin panel and the public site, reusing its real components instead of duplicating them, plus a front-page editor with <b>drag & drop</b> that mirrors how an editor or layout designer thinks about building a front page."
+    tags: [Nodejs, MongoDB, Nextjs, Gatsby, GCP, Firebase, Docker]
     moreDetail: >-
-      TODO: translate moreDetail.
+      Advanced technical SEO (sitemap with real per-article lastmod, a dedicated sitemap for
+      Google News, RSS feed, Open Graph/JSON-LD metadata) and a PWA strategy with content-aware
+      caching. I also independently maintain the full production infrastructure
+      (VPS, CI/CD pipelines, cloud services), having maintained and later migrated
+      a previous generation of this same infrastructure.
 
   - id: fravega
     title: "Frávega"
-    subtitle: "TODO: translate subtitle"
-    when: "2019 — 2023"
-    blurb: "TODO: translate blurb."
+    subtitle: "Full Stack Developer"
+    when: "2019 — late 2023"
+    blurb: "Frávega Marketplace backoffice."
     bullets:
-      - "TODO: translate bullet 1"
-      - "TODO: translate bullet 2"
-      - "TODO: translate bullet 3"
-    tags: [React, Next.js, NestJS, GraphQL, MongoDB]
+      - "One of the team's technical go-to people: <b>onboarding, follow-up, and code review</b> for new team members."
+      - "Took part in defining the team's criteria for error handling, state management, and design patterns."
+      - "Worked on the <b>TypeScript migration</b> of the backoffice services and the Next.js upgrade."
+    tags: [React, Next.js, NestJS, GraphQL, MongoDB, Docker]
 
 earlyCareer:
-  - when: "2004—2006"
-    text: "TODO: translate"
-  - when: "2006—2009"
-    text: "TODO: translate"
-  - when: "2009"
-    text: "TODO: translate"
-  - when: "2009—2010"
-    text: "TODO: translate"
-  - when: "2010—2015"
-    text: "TODO: translate"
+  - when: "2011—2015"
+    text: "Acro Soluciones (co-founder) — custom PHP solutions and content management (Alfresco CMS), notable client Medife."
+  - when: "2010—2011"
+    text: "Etermax — financial instrument trading app for BlackBerry, J2ME."
+  - when: "2009-2010"
+    text: "TGV — Java/J2EE development for a United Nations agency system."
+  - when: "2007—2009"
+    text: "Gameloft — maintenance and porting of J2ME games for the North American market (Sidekick Slide) and BlackBerry, as part of the team dedicated to the client's strictest certifications."
+  - when: "2005—2007"
+    text: "ITCON Consulting — Lotus Notes/LotusScript, clients Banco Macro and Danone."
 
 skills:
-  Frontend: [React, TypeScript, Next.js, Gatsby, MUI, Redux Toolkit, React Query, Module Federation]
-  Backend: [Node.js, Express, NestJS, GraphQL, Java, Spring Boot]
+  Frontend: [React, TypeScript, Next.js, Gatsby, MUI, Redux, Module Federation, Jest, tailwind]
+  Backend: [Node.js, Express, NestJS, GraphQL, Java, Spring Boot, PHP]
   Data: [MongoDB, Mongoose, PostgreSQL, TypeORM]
   "Infra / DevOps": [Docker, GitHub Actions, GitLab CI/CD, Jenkins, GCP, Firebase, Linux/VPS]
   "Currently learning": [Rust]
 
 education:
-  - "TODO: translate (Technical Programmer — ...)"
-  - "TODO: translate (Systems Engineering — UBA — unfinished)"
+  - "Computer Programming Technician — E.T. Nº3 María Sánchez de Thompson (1999—2004)"
+  - "Systems Engineering — UBA (unfinished)"
   - "Spanish — native · English — intermediate"
 
 aiWorkflow:
   heading: "AI-powered workflow"
   bullets:
-    - "TODO: translate bullet 1"
-    - "TODO: translate bullet 2"
-    - "TODO: translate bullet 3"
-    - "TODO: translate bullet 4"
-    - "TODO: translate bullet 5 (MCP/Anthropic training)"
-    - "TODO: translate bullet 6"
+    - "I delegate research and code diagnostics in parallel (sub-agents) to help analyze whole architectures before making design decisions."
+    - "Joint planning of features and architecture refactors before writing code."
+    - "Assisted debugging on large, legacy codebases."
+    - "Specific training in MCP (Model Context Protocol) and agent architectures through Anthropic's educational programs."
 
 leadership:
   heading: "Leadership, product thinking & collaboration"
   bullets:
-    - "TODO: translate bullet 1"
-    - "TODO: translate bullet 2"
-    - "TODO: translate bullet 3"
-    - "TODO: translate bullet 4"
+    - "Experience coordinating work teams, keeping people in different roles in sync and communicating smoothly."
+    - "Requirements gathering and real use-case analysis: before writing code, I study the actual day-to-day dynamics of the user's work to design accordingly, not the other way around."
+    - "Go-to technical reference within teams: mentoring, onboarding, and defining shared criteria."
