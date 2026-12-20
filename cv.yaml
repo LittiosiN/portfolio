@@ -92,7 +92,7 @@ jobs:
 
 earlyCareer:
   - when: "2011—2015"
-    text: "Acro Soluciones (cofundador) — soluciones a medida en PHP y gestión de contenidos (Alfresco CMS), cliente destacado Medife."
+    text: "Acro Soluciones — soluciones a medida en PHP y gestión de contenidos (Alfresco CMS), cliente destacado Medife."
   - when: "2010—2011"
     text: "Etermax — app de compra/venta de instrumentos financieros para BlackBerry, J2ME."
   - when: "2009-2010"
