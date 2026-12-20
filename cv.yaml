@@ -33,6 +33,7 @@ jobs:
       - "Adopción de <b>React Query</b> para server-state, separado correctamente del estado de UI."
       - "Lint estricto y testing con <b>Vitest</b>."
       - "Mantenimiento de un módulo legacy heredado de mayor complejidad."
+      - "Mejoré la calidad y confiabilidad del código respecto a cómo se venía trabajando en los repos previos del cliente: menos errores de tipado, testing consistente, stack actualizado, y un proceso de build que mitiga vulnerabilidades."
     tags: [React, TypeScript, Vite, NestJS, Java, Docker, PostgreSQL, TypeORM, Spring Boot, Vitest]
 
   - id: ambigu-shopery
