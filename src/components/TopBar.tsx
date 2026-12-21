@@ -62,7 +62,12 @@ export function TopBar({
       </div>
 
       <button className="btn" onClick={onDownloadPdf}>
-        ⭳ descargar PDF
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+          <path d="M12 3v12" />
+          <path d="M6 11l6 6 6-6" />
+          <path d="M5 21h14" />
+        </svg>
+        descargar PDF
       </button>
       <button className="btn primary" onClick={onToggleConsole}>
         {consoleActive ? '◂ volver a vista normal' : '▸ modo consola'}
