@@ -7,6 +7,7 @@ profile:
   location: "Buenos Aires, Argentina · 20+ años de experiencia en desarrollo de software"
   email: "joaquinabelleira@gmail.com"
   linkedin: "https://linkedin.com/in/joaquin-ignacio-abelleira-iglesias-a30332193"
+  portfolio: "https://littiosin.github.io/portfolio/"
 
 summary: >-
   Desarrollador full stack con <b>más de 20 años</b> de experiencia, desde Java para mobiles
@@ -91,6 +92,10 @@ jobs:
     pdfBulletIndices: [0, 2]
 
 earlyCareer:
+  - when: "2017—2019"
+    text: "Rana — Desarrollo de una app para entrenamiento de personal de estaciones de servicio(SHELL), NodeJs, React, PHP."
+  - when: "2016—2017"
+    text: "Kalimera Cafe — Administración, atención al cliente y trato con proveedores(emprendimiento familiar)."
   - when: "2011—2015"
     text: "Acro Soluciones — soluciones a medida en PHP y gestión de contenidos (Alfresco CMS), cliente destacado Medife."
   - when: "2010—2011"

@@ -122,7 +122,8 @@ const html = `
   <div class="contact">
     ${cv.profile.location} ·
     <a href="mailto:${cv.profile.email}">${cv.profile.email}</a> ·
-    <a href="${cv.profile.linkedin}">${cv.profile.linkedin.replace('https://', '')}</a>
+    <a href="${cv.profile.linkedin}">${cv.profile.linkedin.replace('https://', '')}</a> ·
+    <a href="${cv.profile.portfolio}">${cv.profile.portfolio.replace('https://', '').replace(/\/$/, '')}</a>
   </div>
 
   <div class="summary">${cv.summary.trim()}</div>

@@ -34,6 +34,7 @@ export interface CvData {
     location: string
     email: string
     linkedin: string
+    portfolio: string
   }
   summary: string
   jobs: Job[]
