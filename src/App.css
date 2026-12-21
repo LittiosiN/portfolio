@@ -51,6 +51,28 @@
 .theme-select i { width: 9px; height: 9px; border-radius: 50%; display: inline-block; flex-shrink: 0; }
 .theme-select .select { border: none; background: transparent; padding-left: 0; }
 
+/* en desktop, el menú de idioma/tema/consola se comporta como si sus hijos
+   estuvieran directamente en el flex de .topbar (mismo orden visual de siempre) */
+.topbar-menu { display: contents; }
+.topbar-menu-toggle { display: none; }
+
+@media (max-width: 560px) {
+  .topbar-menu-toggle { display: inline-flex; }
+  .topbar-menu {
+    display: none;
+    position: absolute; top: calc(100% + 6px); right: 16px; left: 16px; z-index: 10;
+    flex-direction: column; align-items: stretch; gap: 8px;
+    background: var(--bg2); border: 1px solid var(--border); border-radius: 10px;
+    padding: 12px;
+  }
+  .topbar-menu.open { display: flex; }
+  .topbar-menu .topbar-sep { display: none; }
+  .topbar-menu .select,
+  .topbar-menu .theme-select { width: 100%; }
+  .topbar-menu-toggle.open,
+  .topbar-console-btn { width: 100%; justify-content: center; }
+}
+
 /* ===== NORMAL MODE ===== */
 .normal-view {
   max-width: 920px; margin: 0 auto; padding: 28px 18px 64px;
